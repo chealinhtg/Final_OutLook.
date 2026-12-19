@@ -1,0 +1,548 @@
+.about-container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.about-hero {
+        background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("https://i.pinimg.com/1200x/3b/62/1f/3b621f6238b5357d3ae30e2dd8d84bcb.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+}
+
+.about-hero-inner {
+    padding: 90px 0;
+}
+
+.about-eyebrow {
+    color: #f5c77e;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+
+    max-width: 650px;
+
+    margin: 15px 0;
+}
+
+.about-hero p {
+    font-size: 18px;
+
+    max-width: 600px;
+
+    margin-bottom: 30px;
+}
+
+/* ==================================
+   BUTTONS
+================================== */
+
+.about-button {
+    display: inline-block;
+
+    background-color: white;
+    color: #1b5e20;
+
+    padding: 13px 25px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.about-button:hover {
+    background-color: #e8f5e9;
+    transform: translateY(-3px);
+}
+
+.about-section h2 {
+    color: #1b5e20;
+
+    font-size: 32px;
+
+    margin: 12px 0 20px;
+}
+
+.about-section p {
+    color: #616e7c;
+    line-height: 1.8;
+}
+
+.about-kicker {
+    color: #d97736;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+/* ==================================
+   ABOUT CAMBODIA INFORMATION
+================================== */
+
+.about-intro-grid {
+    display: grid;
+
+    grid-template-columns: 1.3fr 1fr;
+
+    gap: 50px;
+
+    align-items: center;
+}
+
+.about-intro-text p {
+    margin-bottom: 15px;
+}
+
+/* INFORMATION BOX */
+
+.about-facts {
+    background-color: #f7f4ee;
+
+    border: 2px solid #a5d6a7;
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.about-facts h3 {
+    color: #1b5e20;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+
+.fact-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #d6e4d6;
+}
+
+.fact-row:last-child {
+    border-bottom: none;
+}
+
+.fact-row span {
+    color: #616e7c;
+}
+
+.fact-row strong {
+    color: #1f2933;
+    text-align: right;
+}
+
+/* ==================================
+   SECTION HEADINGS
+================================== */
+
+.about-heading {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 40px;
+}
+
+.about-heading h2 {
+    margin-bottom: 12px;
+}
+
+/* ==================================
+   CARDS
+================================== */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.about-card {
+    background-color: white;
+
+    border: 2px solid #a5d6a7;
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.about-card h3 {
+    color: #1b5e20;
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    font-size: 15px;
+}
+
+/* ==================================
+   FOOD SECTION
+================================== */
+
+.food-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* ==================================
+   FINAL CALL TO ACTION
+================================== */
+
+.about-cta {
+    background-color: #1b5e20;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.about-cta h2 {
+    color: white;
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    font-size: 17px;
+
+    margin-bottom: 25px;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 900px) {
+
+    .about-intro-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 640px) {
+
+    .about-hero {
+        min-height: 400px;
+    }
+
+    .about-hero-inner {
+        padding: 60px 0;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 16px;
+    }
+
+    .about-section {
+        padding: 45px 0;
+    }
+
+    .about-section h2 {
+        font-size: 26px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-card {
+        padding: 22px;
+    }
+
+    .about-facts {
+        padding: 20px;
+    }
+
+    .fact-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .fact-row strong {
+        text-align: left;
+    }
+
+}
+
+/* ==================================
+   CAMBODIAN PEOPLE SECTION
+================================== */
+
+.cambodian-people {
+    background-color: #f7f4ee;
+    padding: 80px 0;
+}
+
+/* SECTION HEADING */
+
+.people-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 40px;
+}
+
+.people-heading h2 {
+    color: #1b5e20;
+    font-size: 36px;
+    margin: 15px 0 25px;
+}
+
+/* PARAGRAPH */
+
+.people-description {
+    color: #616e7c;
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* THREE IMAGE LAYOUT */
+
+.people-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* IMAGE BOX */
+
+.people-image {
+    border: 2px solid #a5d6a7;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* IMAGE */
+
+.people-image img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* HOVER EFFECT */
+
+.people-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .people-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .cambodian-people {
+        padding: 50px 0;
+    }
+
+    .people-heading h2 {
+        font-size: 28px;
+    }
+
+    .people-description {
+        font-size: 15px;
+    }
+
+    .people-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .people-image img {
+        height: 250px;
+    }
+}
+
+/* ==================================
+   FOOD CARDS WITH IMAGES
+================================== */
+
+.food-card {
+    padding: 20px;
+    text-align: left;
+}
+
+/* FOOD TITLE */
+
+.food-card h3 {
+    color: #1b5e20;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* FOOD DESCRIPTION */
+
+.food-card p {
+    color: #616e7c;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* IMAGE HOVER EFFECT */
+
+.food-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.food-card:hover .food-image {
+    transform: scale(1.03);
+}
+
+/* ==================================
+   SMALL IMAGES ABOVE CARD TITLES
+================================== */
+
+.image-card {
+    padding: 25px;
+}
+
+/* IMAGE */
+
+.small-card-image {
+    display: block;
+
+    width: 100%;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+
+    transition: transform 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.image-card:hover .small-card-image {
+    transform: scale(1.03);
+}
+
+/* CARD TITLE */
+
+.image-card h3 {
+    color: #1b5e20;
+    margin-bottom: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 640px) {
+
+    .small-card-image {
+        height: 180px;
+    }
+
+}
+
+/* RESPONSIVE */
+
+.about-cream {
+    background-color: #f7f4ee;
+}
+
+.about-section {
+    padding: 70px 0;
+    background-color: white;
+}
+
+.about-section.about-cream {
+    background-color: #f7f4ee;
+}
+
+.about-section .about-container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* MATCH CREAM BACKGROUND */
+
+.about-section.about-cream,
+.cambodian-people {
+    background-color: #f7f4ee;
+}
+
+/* KEEP CARDS WHITE */
+
+.about-section.about-cream .about-card {
+    background-color: white;
+}

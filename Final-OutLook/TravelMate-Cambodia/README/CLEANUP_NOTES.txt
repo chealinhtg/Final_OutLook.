@@ -1,0 +1,59 @@
+CLEANUP NOTES  (Final-OutLook, from the final.progress repo)
+============================================================
+Each page was compared before and after, and the home search, hearts, wishlist,
+details links, quiz and every hamburger menu were tested. The only visual
+changes are the ones marked "VISIBLE" below.
+
+DUPLICATES REMOVED
+------------------
+js/index.html        old copy of the whole page kept inside a comment (434 -> ~200 lines)
+css/explore.css      6 .img-* rules using images/*.jpg (folder does not exist, overridden below)
+                     (the .container rule at 1100px is KEPT: explore has its own .container)
+css/index.css        .card:hover (same rule is in global.css)
+css/quiz.css         repeated rules merged into one each: .question x4, .question h2 x2,
+                     .option-box x2, .option-box:hover x2, .find-button x3,
+                     .find-button:hover x2, .recommendation-card x2
+css/about.css        repeated rules merged: .about-section, .about-cream, .food-image,
+                     .about-section.about-cream
+js/data.js           second copy of toggleMenu() (the one in app.js is used; it now also
+                     sets aria-expanded). quiz.html now loads app.js.
+destinations-detail/*/style.css (all 12)
+                     "*" reset and "html, body" rules that are identical to global.css
+destinations-detail/Kampot River/style.css
+                     24 old navbar/footer rules already in global.css
+                     VISIBLE: Kampot's navbar/footer now look like the other 11 pages
+
+NOT NECESSARY - REMOVED
+-----------------------
+js/index.html        the commented-out "Explore by Category" section
+css/index.css        its rules: .category-grid, .category-card, .cat-icon
+css/global.css       .section-beige, .narrow, .section-center, .error-msg and the old
+                     "View details" pop-up rules (.details-modal, .modal-*, .small-note)
+css/quiz.css         .questionnaire, .questionnaire-intro
+css/about.css        .about-card-icon and .culture-section rules (no element uses them)
+js/explore.html + css/explore.css
+                     commented-out hero paragraph and .hero-sub rules
+
+BUGS FIXED
+----------
+all 12 detail pages  <script src="../app.js"> -> "../../js/app.js" (old path did not exist)
+js/quiz.js           12 "page:" links -> ../destinations-detail/<Name>/index.html
+js/quiz.html         footer link explore.htmlm -> explore.html
+js/about.html        loaded destination.js and cript.js (files do not exist) -> removed
+                     now loads app.js, so the hamburger menu works (it did nothing before)
+                     the <footer> tag was never closed -> closed
+                     global.css is now linked before about.css (team rule)
+                     the "active" menu item was Home -> now About Cambodia
+
+EXPLORE PAGE (VISIBLE)
+----------------------
+css/explore.css      the search bar had margin -38px and covered the "Explore Cambodia"
+                     title. Now margin 10px: the title is above the search bar.
+
+NOT CHANGED (your decision)
+---------------------------
+js/templete.html     the team template. It is not part of the website, so delete it
+                     (and the mention in README_TEAM.txt) if you do not need it any more.
+destinations-detail  the 12 style.css files are almost the same; they could share one file,
+                     but that changes your teammate's structure.
+Explore search       only matches name, province and category, not the description.
